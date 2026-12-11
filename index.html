@@ -1,0 +1,2476 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahmoud Sami Kullab — ICT Specialist, Network Technician (CCNA) &amp; Developer</title>
+<meta name="description" content="Portfolio of Mahmoud Sami Kullab — ICT Specialist, Certified Network Technician (Cisco CCNA: ITN & SRWE), IT & Security Developer with 5+ years of practical experience, 20+ verified credentials, AI-Powered NIDS/IPS, and ProLaptop Ultimate v3.1.">
+<meta name="keywords" content="Mahmoud Sami Kullab, ICT Specialist, CCNA, SRWE, ITN, Network Technician, IT Support, Cybersecurity, AI NIDS IPS, ProLaptop Ultimate, Gaza">
+<meta name="author" content="Mahmoud Sami Kullab">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahmoud-kullab.github.io/it-portfolio/">
+<meta property="og:title" content="Mahmoud Sami Kullab — ICT Specialist &amp; Network Technician (CCNA)">
+<meta property="og:description" content="ICT Specialist · Cisco CCNA (ITN & SRWE) · 5+ Years IT Experience · 20+ Verified Global Credentials · AI NIDS/IPS & ProLaptop Ultimate v3.1.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@m_s_kullab">
+<meta name="twitter:title" content="Mahmoud Sami Kullab — ICT Specialist &amp; Network Technician (CCNA)">
+<meta name="twitter:description" content="ICT Specialist · Cisco CCNA (ITN & SRWE) · 5+ Years Experience · 20+ Verified Credentials.">
+
+<!-- Custom Inline SVG Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23030812'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2300d2ff' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='800' font-size='26' fill='%2300d2ff'%3EMK%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #030712;
+  --bg2: #071022;
+  --bg3: #0c1b38;
+  --accent: #00d2ff;
+  --accent-soft: rgba(0, 210, 255, 0.11);
+  --accent2: #2563eb;
+  --emerald: #10b981;
+  --emerald-soft: rgba(16, 185, 129, 0.13);
+  --amber: #f59e0b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: rgba(0, 210, 255, 0.16);
+  --border-strong: rgba(0, 210, 255, 0.45);
+  --card: rgba(8, 17, 36, 0.78);
+  --card-solid: #081226;
+  --glow: 0 0 30px rgba(0, 210, 255, 0.34);
+  --glow-subtle: 0 0 18px rgba(0, 210, 255, 0.14);
+  --radius: 18px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang="ar"] body { font-family: 'Cairo', sans-serif; }
+html[lang="ar"] { direction: rtl; }
+html[lang="en"] .ar { display: none !important; }
+html[lang="ar"] .en { display: none !important; }
+
+/* Scroll Progress */
+#scrollProgress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--emerald));
+  z-index: 2500;
+  box-shadow: 0 0 12px var(--accent);
+  transition: width 0.08s linear;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #14284a; border-radius: 4px; border: 1px solid var(--border); }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* Cyber Grid Background & Orbs */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 210, 255, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 210, 255, 0.032) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  z-index: -3;
+}
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 50% 10%, transparent 12%, var(--bg) 86%);
+  pointer-events: none;
+  z-index: -2;
+}
+.orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(125px);
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.44;
+  animation: floatOrb 18s ease-in-out infinite alternate;
+}
+.orb1 { width: 520px; height: 520px; background: rgba(37, 99, 235, 0.2); top: -40px; right: -140px; }
+.orb2 { width: 420px; height: 420px; background: rgba(0, 210, 255, 0.14); bottom: 4%; left: -120px; animation-delay: -6s; }
+.orb3 { width: 300px; height: 300px; background: rgba(16, 185, 129, 0.09); top: 45%; right: 20%; animation-delay: -11s; }
+@keyframes floatOrb {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(26px, -22px) scale(1.07); }
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 3.5rem;
+  background: rgba(3, 7, 18, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  transition: box-shadow 0.3s, background 0.3s;
+}
+nav.scrolled {
+  background: rgba(3, 7, 18, 0.94);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+.nav-logo-badge {
+  width: 38px; height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.22), rgba(37, 99, 235, 0.25));
+  border: 1px solid var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--accent);
+  box-shadow: var(--glow-subtle);
+}
+.nav-logo-text {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--text);
+  letter-spacing: 0.06em;
+}
+.nav-logo-text span { color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  gap: 1.65rem;
+  list-style: none;
+  align-items: center;
+}
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.89rem;
+  font-weight: 600;
+  transition: color 0.25s;
+  padding: 0.3rem 0;
+  position: relative;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: -2px;
+  width: 0; height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  box-shadow: var(--glow-subtle);
+  transition: width 0.25s ease;
+}
+.nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+.nav-actions { display: flex; gap: 0.7rem; align-items: center; }
+
+.lang-btn {
+  background: rgba(0, 210, 255, 0.08);
+  border: 1px solid rgba(0, 210, 255, 0.35);
+  border-radius: 100px;
+  padding: 0.38rem 1.05rem;
+  color: var(--accent);
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s;
+  font-family: inherit;
+}
+.lang-btn:hover { background: rgba(0, 210, 255, 0.2); box-shadow: var(--glow-subtle); }
+
+.cv-btn {
+  background: linear-gradient(135deg, var(--accent), #0284c7);
+  color: #030712;
+  padding: 0.42rem 1.18rem;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.25s;
+  box-shadow: var(--glow-subtle);
+}
+.cv-btn:hover { transform: translateY(-2px); box-shadow: var(--glow); }
+
+.mobile-toggle {
+  display: none;
+  background: rgba(0, 210, 255, 0.08);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  width: 40px; height: 40px;
+  border-radius: 10px;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), #0284c7);
+  color: #030712;
+  padding: 0.84rem 1.8rem;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.93rem;
+  transition: all 0.28s;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: var(--glow-subtle);
+  font-family: inherit;
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: var(--glow); }
+
+.btn-outline {
+  background: rgba(0, 210, 255, 0.04);
+  color: var(--text);
+  padding: 0.84rem 1.55rem;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.93rem;
+  border: 1px solid rgba(0, 210, 255, 0.34);
+  transition: all 0.28s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+.btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(0, 210, 255, 0.12);
+  transform: translateY(-3px);
+  box-shadow: var(--glow-subtle);
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 7.4rem 3.5rem 4rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 3.4rem;
+  align-items: center;
+  width: 100%;
+}
+.hero-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+}
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(0, 210, 255, 0.38);
+  border-radius: 100px;
+  padding: 0.34rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--emerald-soft);
+  border: 1px solid rgba(16, 185, 129, 0.42);
+  border-radius: 100px;
+  padding: 0.34rem 0.95rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #34d399;
+  letter-spacing: 0.04em;
+}
+.status-pill::before {
+  content: '';
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--emerald);
+  box-shadow: 0 0 10px var(--emerald);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(1.45); }
+}
+
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2.45rem, 4.7vw, 4.15rem);
+  font-weight: 800;
+  line-height: 1.07;
+  margin-bottom: 0.85rem;
+}
+html[lang="ar"] .hero h1 { font-family: 'Cairo', sans-serif; line-height: 1.22; }
+.gradient-text {
+  background: linear-gradient(90deg, #ffffff 0%, var(--accent) 55%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-sub {
+  font-size: 1.12rem;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+}
+.hero-desc {
+  font-size: 0.99rem;
+  color: rgba(241, 245, 249, 0.84);
+  margin-bottom: 2rem;
+  max-width: 600px;
+  line-height: 1.82;
+}
+.hero-btns {
+  display: flex;
+  gap: 0.78rem;
+  flex-wrap: wrap;
+}
+.hero-quick-links {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+.quick-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0.28rem 0.72rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(8, 17, 36, 0.65);
+  transition: all 0.22s;
+}
+.quick-chip:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Terminal Card */
+.terminal-card {
+  background: linear-gradient(180deg, rgba(12, 27, 56, 0.92), rgba(5, 11, 24, 0.96));
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.68), var(--glow-subtle);
+  position: relative;
+}
+.terminal-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
+.terminal-header {
+  background: rgba(3, 7, 18, 0.96);
+  padding: 0.75rem 1.15rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.terminal-dots { display: flex; gap: 7px; }
+.dot { width: 11px; height: 11px; border-radius: 50%; }
+.dot-r { background: #ff5f56; }
+.dot-y { background: #ffbd2e; }
+.dot-g { background: #27c93f; }
+
+.terminal-tabs { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+.t-tab {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  padding: 0.26rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.t-tab:hover { color: var(--text); }
+.t-tab.active {
+  background: rgba(0, 210, 255, 0.14);
+  border-color: rgba(0, 210, 255, 0.38);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.terminal-body {
+  padding: 1.45rem;
+  min-height: 315px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.t-pane { display: none; }
+.t-pane.active { display: block; animation: fadeIn 0.28s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+.t-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.58rem 0;
+  border-bottom: 1px dashed rgba(0, 210, 255, 0.14);
+  font-size: 0.87rem;
+}
+.t-row:last-child { border-bottom: none; }
+.t-key {
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--muted);
+  font-size: 0.77rem;
+  white-space: nowrap;
+}
+.t-val { font-weight: 700; color: var(--text); text-align: end; }
+
+.code-block {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  line-height: 1.66;
+  color: #cfe4ff;
+  background: rgba(3, 7, 18, 0.78);
+  padding: 1rem 1.05rem;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 210, 255, 0.16);
+  direction: ltr;
+  text-align: left;
+  overflow-x: auto;
+}
+.code-block .c-key { color: var(--accent); }
+.code-block .c-str { color: #7dd3fc; }
+.code-block .c-num { color: var(--amber); }
+.code-block .c-ok { color: #34d399; }
+
+.latest-cert-banner {
+  margin-top: 1.15rem;
+  padding: 0.92rem 1.1rem;
+  background: linear-gradient(90deg, rgba(0, 210, 255, 0.1), rgba(37, 99, 235, 0.08));
+  border: 1px solid rgba(0, 210, 255, 0.35);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+.lcb-text h4 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.15rem;
+}
+.lcb-text p {
+  font-size: 0.82rem;
+  color: var(--text);
+  font-weight: 700;
+}
+.lcb-btn {
+  background: var(--accent);
+  color: #030712;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 0.44rem 0.88rem;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+.lcb-btn:hover { transform: scale(1.04); box-shadow: var(--glow-subtle); }
+
+/* Sections */
+section {
+  position: relative;
+  z-index: 1;
+  padding: 5.2rem 3.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2.6rem;
+}
+.section-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.77rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  display: block;
+}
+.section-title {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+  font-weight: 800;
+}
+html[lang="ar"] .section-title { font-family: 'Cairo', sans-serif; }
+
+/* About */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2.3rem;
+  align-items: stretch;
+}
+.about-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.15rem;
+  backdrop-filter: blur(12px);
+}
+.about-card p {
+  color: rgba(241, 245, 249, 0.86);
+  margin-bottom: 1.05rem;
+  font-size: 0.97rem;
+}
+.career-obj {
+  margin-top: 1.35rem;
+  padding: 1.15rem 1.35rem;
+  background: rgba(0, 210, 255, 0.06);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: 10px;
+}
+.career-obj h3 {
+  color: var(--accent);
+  font-size: 0.98rem;
+  margin-bottom: 0.32rem;
+}
+.coursework-strip {
+  margin-top: 1.35rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid rgba(0, 210, 255, 0.14);
+}
+.coursework-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.65rem;
+  display: block;
+  font-weight: 700;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+}
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.55rem 1.1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: all 0.3s;
+  backdrop-filter: blur(10px);
+}
+.stat-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-4px);
+  box-shadow: var(--glow-subtle);
+}
+.stat-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.35rem;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1.1;
+}
+.stat-label {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-top: 0.45rem;
+  font-weight: 600;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+  gap: 1.45rem;
+}
+.skill-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+}
+.skill-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-5px);
+  box-shadow: var(--glow-subtle);
+}
+.skill-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+.skill-head-left {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.skill-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(0, 210, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.28rem;
+  flex-shrink: 0;
+}
+.skill-category {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.03rem;
+  font-weight: 700;
+}
+html[lang="ar"] .skill-category { font-family: 'Cairo', sans-serif; }
+.skill-pct {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.proficiency-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 100px;
+  overflow: hidden;
+  margin-bottom: 1.15rem;
+}
+.proficiency-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  border-radius: 100px;
+  transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.44rem;
+}
+.tag {
+  background: rgba(0, 210, 255, 0.06);
+  border: 1px solid rgba(0, 210, 255, 0.2);
+  border-radius: 8px;
+  padding: 0.28rem 0.7rem;
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: rgba(241, 245, 249, 0.92);
+  transition: all 0.2s;
+}
+.tag:hover {
+  background: rgba(0, 210, 255, 0.16);
+  border-color: var(--accent);
+}
+.tag.core {
+  background: rgba(0, 210, 255, 0.14);
+  border-color: rgba(0, 210, 255, 0.45);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.7rem;
+}
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2rem;
+  transition: all 0.35s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  backdrop-filter: blur(12px);
+}
+.project-card.flagship {
+  grid-column: 1 / -1;
+  background: linear-gradient(150deg, rgba(12, 30, 64, 0.92), rgba(7, 15, 34, 0.92));
+  border-color: rgba(0, 210, 255, 0.42);
+}
+.project-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+  box-shadow: var(--glow-subtle);
+}
+.project-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+  flex-wrap: wrap;
+}
+.project-title-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.project-icon {
+  width: 54px; height: 54px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(0, 210, 255, 0.36);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+.project-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+html[lang="ar"] .project-title { font-family: 'Cairo', sans-serif; }
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 0.35rem;
+}
+.project-badge {
+  font-family: 'JetBrains Mono', monospace;
+  background: rgba(0, 210, 255, 0.1);
+  border: 1px solid rgba(0, 210, 255, 0.26);
+  border-radius: 6px;
+  padding: 0.16rem 0.56rem;
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+.project-desc {
+  font-size: 0.94rem;
+  color: rgba(241, 245, 249, 0.85);
+  margin-bottom: 1.2rem;
+}
+
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+.metric-tile {
+  background: rgba(3, 7, 18, 0.65);
+  border: 1px solid rgba(0, 210, 255, 0.22);
+  border-radius: 12px;
+  padding: 0.75rem 0.9rem;
+  text-align: center;
+}
+.metric-tile strong {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.15rem;
+  color: var(--accent);
+}
+.metric-tile span {
+  font-size: 0.74rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.pipeline-box {
+  background: rgba(3, 7, 18, 0.68);
+  border: 1px solid rgba(0, 210, 255, 0.22);
+  border-radius: 12px;
+  padding: 0.92rem 1.15rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  direction: ltr;
+}
+.pipe-step {
+  background: rgba(0, 210, 255, 0.09);
+  border: 1px solid rgba(0, 210, 255, 0.26);
+  color: var(--text);
+  padding: 0.28rem 0.65rem;
+  border-radius: 6px;
+}
+.pipe-step.ai { border-color: var(--accent); color: var(--accent); background: rgba(0, 210, 255, 0.16); }
+.pipe-step.sec { border-color: rgba(16, 185, 129, 0.5); color: #34d399; background: rgba(16, 185, 129, 0.12); }
+.pipe-arrow { color: var(--accent); font-weight: 700; }
+
+.project-features {
+  list-style: none;
+  margin-bottom: 1.45rem;
+}
+.project-features li {
+  font-size: 0.88rem;
+  color: rgba(241, 245, 249, 0.8);
+  padding: 0.28rem 0;
+  padding-inline-start: 1.35rem;
+  position: relative;
+}
+.project-features li::before {
+  content: '▹';
+  position: absolute;
+  inset-inline-start: 0;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+/* Credentials Vault */
+.vault-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.9rem;
+}
+.cert-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.filter-btn {
+  background: rgba(8, 17, 36, 0.9);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 0.48rem 1.05rem;
+  border-radius: 100px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s;
+  font-family: inherit;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: rgba(0, 210, 255, 0.16);
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: var(--glow-subtle);
+}
+.filter-btn.verified-toggle.active {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  color: #34d399;
+}
+.cert-search {
+  background: rgba(8, 17, 36, 0.9);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.54rem 1.15rem;
+  border-radius: 100px;
+  font-size: 0.84rem;
+  min-width: 265px;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.cert-search:focus { border-color: var(--accent); box-shadow: var(--glow-subtle); }
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(325px, 1fr));
+  gap: 1.25rem;
+}
+.cert-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  transition: all 0.28s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+}
+.cert-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-4px);
+  box-shadow: var(--glow-subtle);
+}
+.cert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+  flex-wrap: wrap;
+}
+.cert-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  padding: 0.16rem 0.56rem;
+  border-radius: 6px;
+  background: rgba(0, 210, 255, 0.1);
+  color: var(--accent);
+  border: 1px solid rgba(0, 210, 255, 0.24);
+}
+.cert-tag.verified-pill {
+  background: var(--emerald-soft);
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.35);
+}
+.cert-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.42;
+  margin-bottom: 0.3rem;
+}
+.cert-issuer {
+  font-size: 0.84rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+.cert-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.05rem;
+  padding-top: 0.72rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  gap: 0.5rem;
+}
+.cert-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+.cert-verify {
+  font-size: 0.79rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.2s;
+}
+.cert-verify.direct { color: #34d399; }
+.cert-verify:hover { text-decoration: underline; }
+
+#emptyCertState {
+  display: none;
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  background: var(--card);
+  border: 1px dashed var(--border-strong);
+  border-radius: 16px;
+  color: var(--muted);
+}
+
+/* Timeline */
+.dual-timeline {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.8rem;
+}
+.timeline-col h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.24rem;
+  color: var(--accent);
+  margin-bottom: 1.6rem;
+}
+html[lang="ar"] .timeline-col h3 { font-family: 'Cairo', sans-serif; }
+.timeline {
+  position: relative;
+  padding-inline-start: 1.75rem;
+  border-inline-start: 2px solid rgba(0, 210, 255, 0.24);
+}
+.timeline-item {
+  padding-bottom: 1.8rem;
+  position: relative;
+}
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: -2.18rem;
+  top: 14px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent);
+}
+.tl-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.2rem 1.35rem;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.tl-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+.tl-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--accent);
+  font-weight: 700;
+  background: rgba(0, 210, 255, 0.09);
+  padding: 0.16rem 0.65rem;
+  border-radius: 100px;
+  display: inline-block;
+  margin-bottom: 0.45rem;
+}
+.tl-title {
+  font-weight: 800;
+  font-size: 1.04rem;
+  color: var(--text);
+}
+.tl-badge {
+  display: inline-block;
+  border: 1px solid rgba(0, 210, 255, 0.35);
+  border-radius: 100px;
+  padding: 0.06rem 0.55rem;
+  font-size: 0.69rem;
+  color: var(--accent);
+  margin-inline-start: 0.4rem;
+}
+.tl-org {
+  font-size: 0.87rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.tl-desc {
+  font-size: 0.87rem;
+  color: rgba(241, 245, 249, 0.82);
+}
+
+/* Contact */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 2.8rem;
+  align-items: center;
+}
+.contact-info { display: flex; flex-direction: column; gap: 0.85rem; }
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.3rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--text);
+  transition: all 0.25s;
+}
+.contact-item:hover {
+  border-color: var(--accent);
+  transform: translateX(5px);
+  box-shadow: var(--glow-subtle);
+}
+html[lang="ar"] .contact-item:hover { transform: translateX(-5px); }
+.contact-item-left { display: flex; align-items: center; gap: 1rem; }
+.contact-icon {
+  width: 42px; height: 42px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(0, 210, 255, 0.26);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.08rem;
+  color: var(--accent);
+  flex-shrink: 0;
+  font-weight: 800;
+}
+.contact-label { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.contact-value { font-size: 0.93rem; font-weight: 700; }
+
+.copy-pill {
+  background: rgba(0, 210, 255, 0.1);
+  border: 1px solid rgba(0, 210, 255, 0.34);
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.32rem 0.74rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+.copy-pill:hover { background: var(--accent); color: #030712; }
+
+.secure-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2.55rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+}
+.secure-box::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--emerald));
+}
+.secure-box h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.48rem;
+  margin-bottom: 0.75rem;
+}
+html[lang="ar"] .secure-box h3 { font-family: 'Cairo', sans-serif; }
+.secure-box p { color: var(--muted); margin-bottom: 1.7rem; font-size: 0.94rem; }
+.secure-box .btn-primary, .secure-box .btn-outline {
+  width: 100%;
+  margin-bottom: 0.85rem;
+  padding: 0.92rem;
+}
+
+/* Back To Top & Toast */
+#backToTop {
+  position: fixed;
+  bottom: 24px;
+  inset-inline-end: 24px;
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: rgba(8, 17, 36, 0.92);
+  border: 1px solid var(--border-strong);
+  color: var(--accent);
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(14px);
+  transition: all 0.25s;
+  z-index: 2000;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
+}
+#backToTop.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+#backToTop:hover { background: var(--accent); color: #030712; box-shadow: var(--glow); }
+
+#toast {
+  position: fixed;
+  bottom: 24px;
+  inset-inline-start: 24px;
+  background: var(--accent);
+  color: #030712;
+  font-weight: 800;
+  padding: 0.75rem 1.3rem;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(15px);
+  transition: all 0.3s ease;
+  z-index: 3000;
+}
+#toast.show { opacity: 1; transform: translateY(0); }
+
+footer {
+  text-align: center;
+  padding: 2.3rem 1.5rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.86rem;
+  background: rgba(3, 7, 18, 0.94);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: all 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 992px) {
+  .hero-grid, .about-grid, .dual-timeline, .contact-grid, .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .metrics-row { grid-template-columns: repeat(2, 1fr); }
+  nav { padding: 0.9rem 1.5rem; }
+  section, .hero { padding: 4.3rem 1.5rem; }
+  .hero { padding-top: 6.4rem; }
+}
+@media (max-width: 768px) {
+  .mobile-toggle { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: rgba(3, 7, 18, 0.98);
+    flex-direction: column;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border);
+    gap: 1.1rem;
+  }
+  .nav-links.open { display: flex; }
+  .cert-search { width: 100%; min-width: 0; }
+  .latest-cert-banner { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<div id="scrollProgress"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+<div id="toast">✓ Copied to clipboard!</div>
+<button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<nav id="mainNav">
+  <a href="#" class="nav-brand">
+    <div class="nav-logo-badge">MK</div>
+    <div class="nav-logo-text">M·S·<span>KULLAB</span></div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" class="nav-item" onclick="closeMenu()"><span class="en">About</span><span class="ar">عني</span></a></li>
+    <li><a href="#skills" class="nav-item" onclick="closeMenu()"><span class="en">Skills</span><span class="ar">المهارات</span></a></li>
+    <li><a href="#projects" class="nav-item" onclick="closeMenu()"><span class="en">Projects</span><span class="ar">المشاريع</span></a></li>
+    <li><a href="#certifications" class="nav-item" onclick="closeMenu()"><span class="en">Credentials</span><span class="ar">الشهادات</span></a></li>
+    <li><a href="#experience" class="nav-item" onclick="closeMenu()"><span class="en">Experience</span><span class="ar">الخبرة</span></a></li>
+    <li><a href="#contact" class="nav-item" onclick="closeMenu()"><span class="en">Contact</span><span class="ar">تواصل</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="lang-btn" onclick="toggleLang()" id="langBtn">عربي</button>
+    <a href="./CV.pdf" target="_blank" class="cv-btn">
+      <span class="en">📄 CV</span>
+      <span class="ar">📄 السيرة الذاتية</span>
+    </a>
+    <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid">
+    <div class="hero-content">
+      <div class="hero-badges-row">
+        <div class="status-pill">
+          <span class="en">Open to Work · Remote &amp; Full-Time</span>
+          <span class="ar">متاح للعمل · عن بُعد ودوام كامل</span>
+        </div>
+        <div class="hero-tag">
+          <span class="en">ICT Specialist · Cisco CCNA Certified</span>
+          <span class="ar">أخصائي تقنية معلومات · معتمد سيسكو CCNA</span>
+        </div>
+      </div>
+
+      <h1>
+        <span class="en">Mahmoud<br><span class="gradient-text">Sami Kullab</span></span>
+        <span class="ar">محمود<br><span class="gradient-text">سامي كلاب</span></span>
+      </h1>
+      <p class="hero-sub">
+        <span class="en">ICT Specialist · Network Technician (CCNA: ITN &amp; SRWE) · IT &amp; Security Developer</span>
+        <span class="ar">أخصائي تقنية معلومات · فني شبكات (CCNA: ITN &amp; SRWE) · مطور أنظمة وأمن</span>
+      </p>
+      <p class="hero-desc">
+        <span class="en">5+ years of hands-on experience in IT technical support, enterprise networking, and systems diagnostics. Co-architect of an AI-Powered NIDS/IPS network defense system (86.82% accuracy, 90.1% zero-day recall) and creator of the 100-tool ProLaptop Ultimate v3.1 framework.</span>
+        <span class="ar">أكثر من 5 سنوات من الخبرة العملية في الدعم الفني، هندسة الشبكات، وصيانة وتشخيص الأنظمة. مشارك في بناء نظام كشف ومنع التسلل بالذكاء الاصطناعي (NIDS/IPS) ومطور إطار الصيانة والأمن السيبراني ProLaptop Ultimate v3.1 الذي يضم 100 أداة احترافية.</span>
+      </p>
+
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">
+          <span class="en">⚡ Hire Me</span><span class="ar">⚡ وظفني الآن</span>
+        </a>
+        <a href="./CV.pdf" target="_blank" class="btn-outline">
+          <span class="en">📄 Download CV</span><span class="ar">📄 تحميل السيرة الذاتية</span>
+        </a>
+        <a href="#projects" class="btn-outline">
+          <span class="en">🛡️ Featured Projects</span><span class="ar">🛡️ أبرز المشاريع</span>
+        </a>
+        <a href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank" class="btn-outline">
+          <span class="en">📁 Drive Archive</span><span class="ar">📁 أرشيف الشهادات</span>
+        </a>
+      </div>
+
+      <div class="hero-quick-links">
+        <a href="https://linkedin.com/in/m-kullab" target="_blank" class="quick-chip">in/m-kullab ↗</a>
+        <a href="https://github.com/mahmoud-kullab" target="_blank" class="quick-chip">gh/mahmoud-kullab ↗</a>
+        <a href="https://x.com/m_s_kullab" target="_blank" class="quick-chip">x/@m_s_kullab ↗</a>
+        <a href="https://tryhackme.com/Mahmoud.kullab/badges/terminaled" target="_blank" class="quick-chip">thm/Mahmoud.kullab ↗</a>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE 4-TAB TERMINAL -->
+    <div class="terminal-card">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="dot dot-r"></span>
+          <span class="dot dot-y"></span>
+          <span class="dot dot-g"></span>
+        </div>
+        <div class="terminal-tabs">
+          <button class="t-tab active" onclick="switchTab('tab-status', this)">whoami.sh</button>
+          <button class="t-tab" onclick="switchTab('tab-ccna', this)">ccna.json</button>
+          <button class="t-tab" onclick="switchTab('tab-nids', this)">nids_ai.py</button>
+          <button class="t-tab" onclick="switchTab('tab-prolaptop', this)">prolaptop.ps1</button>
+        </div>
+      </div>
+
+      <div class="terminal-body">
+        <div id="tab-status" class="t-pane active">
+          <div class="t-row">
+            <span class="t-key"><span class="en">SPECIALIZATION</span><span class="ar">التخصص المهني</span></span>
+            <span class="t-val"><span class="en">ICT Support · Cisco Networking (CCNA)</span><span class="ar">الدعم الفني · شبكات سيسكو (CCNA)</span></span>
+          </div>
+          <div class="t-row">
+            <span class="t-key"><span class="en">EXPERIENCE</span><span class="ar">الخبرة الميدانية</span></span>
+            <span class="t-val"><span class="en">5+ Years (IT Support &amp; Networks)</span><span class="ar">+5 سنوات (دعم فني وشبكات)</span></span>
+          </div>
+          <div class="t-row">
+            <span class="t-key"><span class="en">ACTIVE ROLES</span><span class="ar">الأدوار الحالية</span></span>
+            <span class="t-val"><span class="en">ICT Specialist (PRCS) · AFOQ Mentor</span><span class="ar">أخصائي ICT بالهلال الأحمر · موجه بـ أفق</span></span>
+          </div>
+          <div class="t-row">
+            <span class="t-key"><span class="en">CREDENTIALS</span><span class="ar">الشهادات الموثقة</span></span>
+            <span class="t-val" style="color:#34d399"><span class="en">20 Verified · Cisco, NVIDIA, HP, THM</span><span class="ar">20 شهادة · Cisco, NVIDIA, HP, THM</span></span>
+          </div>
+          <div class="t-row">
+            <span class="t-key"><span class="en">CORE STACK</span><span class="ar">الترسانة التقنية</span></span>
+            <span class="t-val" style="color:var(--accent)">Cisco · Linux · Python · PowerShell · Java</span>
+          </div>
+        </div>
+
+        <div id="tab-ccna" class="t-pane">
+          <div class="code-block">
+{<br>
+&nbsp;&nbsp;<span class="c-key">"track"</span>: <span class="c-str">"Cisco Networking Academy"</span>,<br>
+&nbsp;&nbsp;<span class="c-key">"ccna_srwe"</span>: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-key">"issued"</span>: <span class="c-str">"2026-11-11"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-key">"cert_id"</span>: <span class="c-str">"3a25073c-bd10-4bde-972d-7940226f342c"</span><br>
+&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;<span class="c-key">"ccna_itn"</span>: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-key">"issued"</span>: <span class="c-str">"2026-10-25"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-key">"credly"</span>: <span class="c-ok">"verified"</span><br>
+&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;<span class="c-key">"skills"</span>: [<span class="c-str">"VLANs"</span>, <span class="c-str">"STP"</span>, <span class="c-str">"EtherChannel"</span>, <span class="c-str">"WLAN/WLC"</span>, <span class="c-str">"L2 Security"</span>]<br>
+}
+          </div>
+        </div>
+
+        <div id="tab-nids" class="t-pane">
+          <div class="code-block">
+<span class="c-key"># AI-Powered NIDS/IPS Research Telemetry</span><br>
+flow_features = <span class="c-num">42</span>  <span class="c-key"># Live Scapy Sniffer</span><br>
+classifier    = <span class="c-str">"XGBoost"</span>     <span class="c-ok"># Acc: 86.82% | F1: 0.8205</span><br>
+zero_day      = [<span class="c-str">"Autoencoder"</span>, <span class="c-str">"IsolationForest"</span>]<br>
+ae_metrics    = {<span class="c-key">"recall"</span>: <span class="c-num">0.901</span>, <span class="c-key">"roc_auc"</span>: <span class="c-num">0.960</span>}<br>
+mitigation    = <span class="c-str">"FastAPI -> WebSocket SOC -> iptables DROP"</span>
+          </div>
+        </div>
+
+        <div id="tab-prolaptop" class="t-pane">
+          <div class="code-block">
+<span class="c-key"># ProLaptop Ultimate v3.1 — Admin Toolkit</span><br>
+<span class="c-key">$Tools</span>   = <span class="c-num">100</span>  <span class="c-key"># PowerShell + Batch Suite</span><br>
+<span class="c-key">$Modules</span> = @(<span class="c-str">"SystemRepair(18)"</span>, <span class="c-str">"CyberSec(15)"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"NetworkDNS(13)"</span>, <span class="c-str">"Diagnostics(16)"</span>, <span class="c-str">"WinPE"</span>)<br>
+<span class="c-key">$Repo</span>    = <span class="c-ok">"github.com/mahmoud-kullab/ProLaptop-Ultimate"</span>
+          </div>
+        </div>
+
+        <div class="latest-cert-banner">
+          <div class="lcb-text">
+            <h4><span class="en">● LATEST CISCO CREDENTIAL</span><span class="ar">● أحدث شهادة معتمدة من سيسكو</span></h4>
+            <p>CCNA: Switching, Routing &amp; Wireless Essentials (Nov 11, 2026)</p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank" class="lcb-btn">
+            <span class="en">Verify ↗</span><span class="ar">التحقق ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+  <div class="section-header">
+    <div>
+      <span class="section-label"><span class="en">01 // Identity &amp; Telemetry</span><span class="ar">01 // الهوية والمؤشرات الرقمية</span></span>
+      <h2 class="section-title"><span class="en">About Me</span><span class="ar">من أنا</span></h2>
+    </div>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-card">
+      <p class="en">I am an ICT Specialist, Certified Network Technician (Cisco CCNA: ITN &amp; SRWE), and IT Developer based in Khan Younis, Gaza Strip, bringing over 5 years of practical experience in IT technical support, hardware/software diagnostics, enterprise networking, and secure data management.</p>
+      <p class="ar">أنا أخصائي تقنية معلومات وفني شبكات معتمد من سيسكو (CCNA: ITN &amp; SRWE) ومطور أنظمة في خان يونس، قطاع غزة، أمتلك أكثر من 5 سنوات من الخبرة العملية في الدعم الفني، صيانة وتشخيص الحواسيب والهواتف الذكية، وهندسة الشبكات وإدارة البيانات.</p>
+
+      <p class="en">Currently volunteering as an ICT Specialist &amp; Data Entry Clerk with the Palestinian Red Crescent Society (PRCS) and serving as a Technical Mentor with the Ofuq (AFOQ) Engineering Community &amp; TALENT platform. I specialize in turning complex IT maintenance, networking, and security workflows into reliable, automated systems.</p>
+      <p class="ar">أتطوع حالياً كأخصائي تقنية معلومات ومدخل بيانات في جمعية الهلال الأحمر الفلسطيني، وأعمل كموجه تقني لدعم المتعلمين وتنمية مهاراتهم العملية ضمن فريق ومجتمع أفق الهندسي (AFOQ) ومنصة TALENT للتعليم والتدريب.</p>
+
+      <div class="career-obj">
+        <h3 class="en">Career Objective</h3>
+        <h3 class="ar">الهدف المهني</h3>
+        <p class="en" style="margin-bottom:0">Seeking impactful full-time, remote, or hybrid roles in IT Support &amp; Infrastructure, Network Administration (CCNA), Data Management, and Technical Operations where I can build and maintain resilient, secure IT environments.</p>
+        <p class="ar" style="margin-bottom:0">أتطلع لفرص عمل مؤثرة (دوام كامل أو عن بُعد) في مجالات الدعم الفني والبنية التحتية، إدارة وهندسة الشبكات (CCNA)، إدارة البيانات، والعمليات التقنية لضمان استمرارية الأنظمة وحمايتها بكفاءة عالية.</p>
+      </div>
+
+      <div class="coursework-strip">
+        <span class="coursework-label"><span class="en">Verified Global Training Tracks</span><span class="ar">مسارات التدريب والاعتماد الدولي</span></span>
+        <div class="skill-tags">
+          <span class="tag"><span class="en">Cisco CCNA (ITN &amp; SRWE)</span><span class="ar">مسار سيسكو CCNA (ITN &amp; SRWE)</span></span>
+          <span class="tag"><span class="en">TryHackMe Recon &amp; Linux</span><span class="ar">أمن الشبكات ولينكس (TryHackMe)</span></span>
+          <span class="tag"><span class="en">NVIDIA Jetson Nano AI</span><span class="ar">الذكاء الاصطناعي (NVIDIA)</span></span>
+          <span class="tag"><span class="en">Coursera Excel Data Entry</span><span class="ar">إدارة البيانات وإكسل (Coursera)</span></span>
+          <span class="tag"><span class="en">HP LIFE Business Email</span><span class="ar">التواصل المهني (HP LIFE)</span></span>
+          <span class="tag"><span class="en">Edraak ICDL Base</span><span class="ar">الرخصة الدولية ICDL (إدراك)</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-num" data-target="5" data-suffix="+">5+</span>
+        <div class="stat-label"><span class="en">Years Field Experience</span><span class="ar">سنوات خبرة عملية</span></div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="20" data-suffix="+">20+</span>
+        <div class="stat-label"><span class="en">Verified Credentials</span><span class="ar">شهادة وشارة دولية</span></div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="100" data-suffix="+">100+</span>
+        <div class="stat-label"><span class="en">Tools Engineered</span><span class="ar">أداة برمجية مطورة</span></div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="86.8" data-suffix="%" data-decimal="1">86.8%</span>
+        <div class="stat-label"><span class="en">AI NIDS Accuracy</span><span class="ar">دقة نظام كشف التسلل</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="reveal">
+  <div class="section-header">
+    <div>
+      <span class="section-label"><span class="en">02 // Technical Matrix</span><span class="ar">02 // المصفوفة التقنية</span></span>
+      <h2 class="section-title"><span class="en">Core Competencies</span><span class="ar">التخصصات والمهارات</span></h2>
+    </div>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div>
+        <div class="skill-head">
+          <div class="skill-head-left">
+            <div class="skill-icon">🌐</div>
+            <div class="skill-category"><span class="en">Network Engineering (Cisco)</span><span class="ar">هندسة الشبكات وسيسكو</span></div>
+          </div>
+          <span class="skill-pct">95%</span>
+        </div>
+        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 95%"></div></div>
+        <div class="skill-tags">
+          <span class="tag core">CCNA: ITN &amp; SRWE</span>
+          <span class="tag">VLANs &amp; Inter-VLAN Routing</span>
+          <span class="tag">STP &amp; EtherChannel</span>
+          <span class="tag">WLANs &amp; WLC Security</span>
+          <span class="tag">Layer 2 Switch Security</span>
+          <span class="tag">IPv4/IPv6 Static Routing</span>
+          <span class="tag">FHRP &amp; DHCP/SLAAC</span>
+          <span class="tag">Cisco Packet Tracer</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div>
+        <div class="skill-head">
+          <div class="skill-head-left">
+            <div class="skill-icon">🛡️</div>
+            <div class="skill-category"><span class="en">Security &amp; Linux Systems</span><span class="ar">أمن الشبكات وأنظمة لينكس</span></div>
+          </div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 90%"></div></div>
+        <div class="skill-tags">
+          <span class="tag core">AI NIDS / IPS</span>
+          <span class="tag">Zero-Day Anomaly Hunting</span>
+          <span class="tag">Active &amp; Passive Recon</span>
+          <span class="tag">Nmap Host Discovery</span>
+          <span class="tag">Linux Fundamentals</span>
+          <span class="tag">Firewall (iptables)</span>
+          <span class="tag">Live Packet Capture (Scapy)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div>
+        <div class="skill-head">
+          <div class="skill-head-left">
+            <div class="skill-icon">💻</div>
+            <div class="skill-category"><span class="en">IT Support &amp; Systems Admin</span><span class="ar">الدعم الفني وإدارة الأنظمة</span></div>
+          </div>
+          <span class="skill-pct">96%</span>
+        </div>
+        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 96%"></div></div>
+        <div class="skill-tags">
+          <span class="tag core">Hardware Maintenance</span>
+          <span class="tag">Software Diagnostics</span>
+          <span class="tag">Windows Administration</span>
+          <span class="tag">WinPE Offline Recovery</span>
+          <span class="tag">PowerShell &amp; BAT Scripting</span>
+          <span class="tag">Remote &amp; Onsite L1/L2 Support</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div>
+        <div class="skill-head">
+          <div class="skill-head-left">
+            <div class="skill-icon">🧠</div>
+            <div class="skill-category"><span class="en">AI, Programming &amp; Data</span><span class="ar">الذكاء الاصطناعي والبرمجة والبيانات</span></div>
+          </div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 88%"></div></div>
+        <div class="skill-tags">
+          <span class="tag core">NVIDIA Jetson Nano AI</span>
+          <span class="tag">Python, XGBoost &amp; Autoencoders</span>
+          <span class="tag">FastAPI &amp; WebSocket</span>
+          <span class="tag">Java (OOP, CRUD)</span>
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">Excel Data Entry &amp; QA</span>
+          <span class="tag">HP LIFE Business Email</span>
+          <span class="tag">ICDL &amp; Canva Pro</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+  <div class="section-header">
+    <div>
+      <span class="section-label"><span class="en">03 // System Builds &amp; Engineering</span><span class="ar">03 // بناء الأنظمة والمشاريع</span></span>
+      <h2 class="section-title"><span class="en">Featured Projects</span><span class="ar">المشاريع الهندسية والبرمجية</span></h2>
+    </div>
+  </div>
+
+  <div class="projects-grid">
+    <!-- Flagship Project -->
+    <div class="project-card flagship">
+      <div>
+        <div class="project-header">
+          <div class="project-title-group">
+            <div class="project-icon">🧠</div>
+            <div>
+              <div class="project-title">
+                <span class="en">AI-Powered Network Intrusion Detection &amp; Prevention System (NIDS/IPS)</span>
+                <span class="ar">نظام كشف ومنع التسلل بالذكاء الاصطناعي (AI-Powered NIDS/IPS)</span>
+              </div>
+              <div class="project-tech">
+                <span class="project-badge">Python</span>
+                <span class="project-badge">XGBoost</span>
+                <span class="project-badge">Deep Autoencoder</span>
+                <span class="project-badge">Isolation Forest</span>
+                <span class="project-badge">FastAPI &amp; WebSocket</span>
+                <span class="project-badge">Scapy &amp; iptables</span>
+              </div>
+            </div>
+          </div>
+          <span class="cert-tag verified-pill"><span class="en">Applied Security Research · Aug 2026</span><span class="ar">مشروع بحثي وتطبيقي · 2026</span></span>
+        </div>
+
+        <p class="project-desc en">An end-to-end intelligent network defense architecture that captures live traffic, extracts 42 flow features, classifies known attacks with high precision, hunts unseen zero-day anomalies, and automatically blocks malicious IPs while streaming real-time alerts to a dark-mode SOC Dashboard.</p>
+        <p class="project-desc ar">منظومة دفاع شبكي ذكية ومتكاملة تعمل على التقاط حركة الشبكة الحية، واستخراج 42 خاصية تدفق، وتصنيف الهجمات المعروفة بدقة عالية، واكتشاف هجمات Zero-Day غير المعروفة مسبقاً، مع حظر عناوين IP المهاجمة تلقائياً وعرض التنبيهات لحظياً عبر لوحة تحكم أمنية (SOC Dashboard).</p>
+
+        <div class="metrics-row">
+          <div class="metric-tile">
+            <strong>86.82%</strong>
+            <span><span class="en">XGBoost Accuracy</span><span class="ar">دقة تصنيف XGBoost</span></span>
+          </div>
+          <div class="metric-tile">
+            <strong>0.8205</strong>
+            <span><span class="en">NSL-KDD F1-Score</span><span class="ar">معامل F1-Score</span></span>
+          </div>
+          <div class="metric-tile">
+            <strong>90.1%</strong>
+            <span><span class="en">Zero-Day Recall</span><span class="ar">كشف هجمات Zero-Day</span></span>
+          </div>
+          <div class="metric-tile">
+            <strong>0.960</strong>
+            <span><span class="en">Autoencoder ROC-AUC</span><span class="ar">مؤشر ROC-AUC</span></span>
+          </div>
+        </div>
+
+        <div class="pipeline-box">
+          <span class="pipe-step">Live Traffic (Scapy)</span>
+          <span class="pipe-arrow">➔</span>
+          <span class="pipe-step">42 Flow Features</span>
+          <span class="pipe-arrow">➔</span>
+          <span class="pipe-step ai">XGBoost Classifier</span>
+          <span class="pipe-arrow">➔</span>
+          <span class="pipe-step ai">Autoencoder + Isolation Forest</span>
+          <span class="pipe-arrow">➔</span>
+          <span class="pipe-step sec">WebSocket SOC + iptables DROP</span>
+        </div>
+
+        <ul class="project-features">
+          <li><span class="en">Benchmarked Decision Tree, Random Forest (GridSearchCV), and winning XGBoost model (86.82% accuracy, 0.8205 F1-score) on the NSL-KDD intrusion benchmark.</span><span class="ar">هندسة ومقارنة نماذج Decision Tree و Random Forest واختيار نموذج XGBoost الفائز بدقة 86.82% على بيانات NSL-KDD.</span></li>
+          <li><span class="en">Built a hybrid Zero-Day anomaly hunting layer combining Deep Autoencoders (0.960 ROC-AUC) and Isolation Forest to catch previously unseen threats.</span><span class="ar">بناء طبقة كشف شذوذ هجينة تجمع بين الشبكات العصبية (Autoencoder) وغابة العزل (Isolation Forest) لاصطياد الهجمات المجهولة.</span></li>
+          <li><span class="en">Validated in a virtualized Proxmox/Kali/Ubuntu lab against live DoS SYN Flood (hping3), Nmap recon, and SSH Brute Force (Hydra) with automated iptables mitigation.</span><span class="ar">اختبار النظام عملياً في بيئة افتراضية ضد هجمات حجب الخدمة (DoS SYN Flood) وفحص المنافذ وتخمين كلمات المرور مع استجابة وحظر فوري عبر iptables.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ProLaptop -->
+    <div class="project-card">
+      <div>
+        <div class="project-header">
+          <div class="project-title-group">
+            <div class="project-icon">🛡️</div>
+            <div>
+              <div class="project-title">ProLaptop Ultimate v3.1</div>
+              <div class="project-tech">
+                <span class="project-badge">PowerShell</span>
+                <span class="project-badge">BAT</span>
+                <span class="project-badge">WinPE</span>
+                <span class="project-badge">100 Tools</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="project-desc en">A comprehensive 100-tool Windows PC maintenance, diagnostics, and cybersecurity framework organized across 7 specialized modules built for IT engineers.</p>
+        <p class="project-desc ar">إطار متكامل لصيانة وتشخيص وأمن أنظمة Windows يضم 100 أداة احترافية موزعة على 7 فئات مع نسخة WinPE للإصلاح دون تشغيل النظام.</p>
+        <ul class="project-features">
+          <li><span class="en">Modules: System Repair (18), Cyber Security (15), Network &amp; DNS (13), Diagnostics (16), Advanced Admin (22).</span><span class="ar">يشمل أقسام: إصلاح النظام (18 أداة)، الأمن السيبراني (15 أداة)، الشبكات (13 أداة)، والتشخيص المتقدم.</span></li>
+          <li><span class="en">Includes bootable WinPE edition, auto SSD/HDD detection, and automated restore-point safety checks.</span><span class="ar">يدعم نسخة WinPE القابلة للإقلاع والكشف التلقائي عن أقراص SSD/HDD وإنشاء نقاط استعادة النظام.</span></li>
+        </ul>
+      </div>
+      <a href="https://github.com/mahmoud-kullab/ProLaptop-Ultimate" target="_blank" class="btn-outline" style="width:100%">
+        <span class="en">View Source on GitHub ↗</span><span class="ar">عرض المشروع على GitHub ↗</span>
+      </a>
+    </div>
+
+    <!-- Library Management System -->
+    <div class="project-card">
+      <div>
+        <div class="project-header">
+          <div class="project-title-group">
+            <div class="project-icon">📚</div>
+            <div>
+              <div class="project-title">Library Management System</div>
+              <div class="project-tech">
+                <span class="project-badge">Java</span>
+                <span class="project-badge">OOP</span>
+                <span class="project-badge">CRUD</span>
+                <span class="project-badge">ArrayList</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="project-desc en">A clean console-based library management application built in Java demonstrating Object-Oriented Programming principles, encapsulation, and complete CRUD workflows.</p>
+        <p class="project-desc ar">نظام إدارة مكتبة مبني بلغة Java يوظف مبادئ البرمجة الكائنية (OOP) والتغليف لإدارة عمليات الاستعارة والبحث والفهرسة بدقة عالية.</p>
+        <ul class="project-features">
+          <li><span class="en">Full CRUD operations: add, case-insensitive search, borrow, return, and delete books seamlessly.</span><span class="ar">إضافة، بحث ذكي غير حساس للأحرف، استعارة، إرجاع، وحذف الكتب بسلاسة.</span></li>
+          <li><span class="en">Robust input validation and exception handling ensuring crash-free execution.</span><span class="ar">تحقق دقيق من المدخلات ومعالجة شاملة للاستثناءات البرمجية.</span></li>
+        </ul>
+      </div>
+      <a href="https://github.com/mahmoud-kullab/Library-Management-System-Java" target="_blank" class="btn-outline" style="width:100%">
+        <span class="en">View Source on GitHub ↗</span><span class="ar">عرض المشروع على GitHub ↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS VAULT -->
+<section id="certifications" class="reveal">
+  <div class="section-header">
+    <div>
+      <span class="section-label"><span class="en">04 // Verified Credentials Vault</span><span class="ar">04 // خزنة الشهادات والاعتمادات الموثقة</span></span>
+      <h2 class="section-title"><span class="en">Certifications &amp; Badges (20)</span><span class="ar">الشهادات والشارات الدولية (20)</span></h2>
+    </div>
+  </div>
+
+  <div class="vault-controls">
+    <div class="cert-filters">
+      <button class="filter-btn active" onclick="filterCerts('all', this)">
+        <span class="en">All (20)</span><span class="ar">الكل (20)</span>
+      </button>
+      <button class="filter-btn" onclick="filterCerts('network', this)">
+        <span class="en">🌐 Cisco &amp; Networking (7)</span><span class="ar">🌐 الشبكات وسيسكو (7)</span>
+      </button>
+      <button class="filter-btn" onclick="filterCerts('cyber', this)">
+        <span class="en">🛡️ CyberSec &amp; Linux (5)</span><span class="ar">🛡️ الأمن السيبراني ولينكس (5)</span>
+      </button>
+      <button class="filter-btn" onclick="filterCerts('ai', this)">
+        <span class="en">🧠 AI &amp; Dev (2)</span><span class="ar">🧠 الذكاء الاصطناعي والبرمجة (2)</span>
+      </button>
+      <button class="filter-btn" onclick="filterCerts('business', this)">
+        <span class="en">💼 ICDL &amp; Business (6)</span><span class="ar">💼 الحاسوب والأعمال (6)</span>
+      </button>
+      <button class="filter-btn verified-toggle" id="verifiedOnlyBtn" onclick="toggleVerifiedOnly(this)">
+        <span class="en">✓ Direct Verify Links (7)</span><span class="ar">✓ روابط تحقق مباشرة (7)</span>
+      </button>
+    </div>
+
+    <input type="text" id="certSearchInput" class="cert-search" oninput="updateCertDisplay()" placeholder="🔍 Search certificates (e.g. CCNA, NVIDIA, HP, Excel)...">
+  </div>
+
+  <div class="certs-grid" id="certsGrid">
+
+    <!-- 1. CCNA: SRWE -->
+    <div class="cert-card" data-category="network" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">CCNA Track 2</span>
+          <span class="cert-tag">ID: 3a25073c</span>
+        </div>
+        <div class="cert-name">CCNA: Switching, Routing, and Wireless Essentials (SRWE)</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Nov 11, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 2. CCNA: ITN -->
+    <div class="cert-card" data-category="network" data-direct="true">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">CCNA Track 1</span>
+          <span class="cert-tag verified-pill">Credly Verified</span>
+        </div>
+        <div class="cert-name">CCNA: Introduction to Networks (ITN)</div>
+        <div class="cert-issuer">Cisco Networking Academy (ID: 2ad6c4b5)</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Oct 25, 2026</span>
+        <a class="cert-verify direct" href="https://www.credly.com/badges/878aa9ff-d2a1-4dcc-b295-3363b6825271/public_url" target="_blank">✓ Verify on Credly ↗</a>
+      </div>
+    </div>
+
+    <!-- 3. Data Entry in Microsoft Excel -->
+    <div class="cert-card" data-category="business" data-direct="true">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Data Management</span>
+          <span class="cert-tag verified-pill">ID: EWAVM2A53AFY</span>
+        </div>
+        <div class="cert-name">Data Entry in Microsoft Excel (إدخال البيانات في مايكروسوفت إكسل)</div>
+        <div class="cert-issuer">Coursera — Alfaisal University &amp; KLD</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Oct 25, 2026</span>
+        <a class="cert-verify direct" href="https://coursera.org/verify/EWAVM2A53AFY" target="_blank">✓ Verify on Coursera ↗</a>
+      </div>
+    </div>
+
+    <!-- 4. HP LIFE Business Email -->
+    <div class="cert-card" data-category="business" data-direct="true">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Business Comm</span>
+          <span class="cert-tag verified-pill">ID: ac5f257a</span>
+        </div>
+        <div class="cert-name">Business Email</div>
+        <div class="cert-issuer">HP LIFE (HP Foundation)</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Jun 17, 2026</span>
+        <a class="cert-verify direct" href="https://www.life-global.org/certificate/ac5f257a-b070-4ac4-9dbd-a889ed05996f" target="_blank">✓ Verify on HP LIFE ↗</a>
+      </div>
+    </div>
+
+    <!-- 5. NVIDIA AI on Jetson Nano -->
+    <div class="cert-card" data-category="ai" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">AI &amp; Deep Learning</span>
+          <span class="cert-tag">ID: FlukilV0Sr...</span>
+        </div>
+        <div class="cert-name">Getting Started with AI on Jetson Nano</div>
+        <div class="cert-issuer">NVIDIA — Certificate of Competency</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Jun 16, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 6. Cisco Networking Basics -->
+    <div class="cert-card" data-category="network" data-direct="true">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Networking</span>
+          <span class="cert-tag verified-pill">Credly Verified</span>
+        </div>
+        <div class="cert-name">Networking Basics</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">May 12, 2026</span>
+        <a class="cert-verify direct" href="https://www.credly.com/badges/94cda99a-f841-4585-aeb3-8ef137ccfd63/public_url" target="_blank">✓ Verify on Credly ↗</a>
+      </div>
+    </div>
+
+    <!-- 7. Nmap Live Host Discovery -->
+    <div class="cert-card" data-category="cyber" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Network Recon</span>
+        </div>
+        <div class="cert-name">Nmap Live Host Discovery</div>
+        <div class="cert-issuer">TryHackMe</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">May 26, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Completion ↗</a>
+      </div>
+    </div>
+
+    <!-- 8. Active Reconnaissance -->
+    <div class="cert-card" data-category="cyber" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Offensive Security</span>
+        </div>
+        <div class="cert-name">Active Reconnaissance</div>
+        <div class="cert-issuer">TryHackMe</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">May 26, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Completion ↗</a>
+      </div>
+    </div>
+
+    <!-- 9. Passive Reconnaissance -->
+    <div class="cert-card" data-category="cyber" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">OSINT &amp; Recon</span>
+        </div>
+        <div class="cert-name">Passive Reconnaissance</div>
+        <div class="cert-issuer">TryHackMe</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">May 26, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Completion ↗</a>
+      </div>
+    </div>
+
+    <!-- 10. Getting Started with Cisco Packet Tracer (Instructor-Led) -->
+    <div class="cert-card" data-category="network" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Instructor-Led</span>
+        </div>
+        <div class="cert-name">Getting Started with Cisco Packet Tracer</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">May 17, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 11. ICDL Base Specialization -->
+    <div class="cert-card" data-category="business" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">4 Certified Modules</span>
+        </div>
+        <div class="cert-name">ICDL Base Specialization (Computer, Word, Excel, Internet &amp; Email)</div>
+        <div class="cert-issuer">Edraak (إدراك)</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Apr 22, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 12. Introduction to Packet Tracer Badge -->
+    <div class="cert-card" data-category="network" data-direct="true">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Cisco Badge</span>
+          <span class="cert-tag verified-pill">Credly Verified</span>
+        </div>
+        <div class="cert-name">Introduction to Packet Tracer</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Apr 18, 2026</span>
+        <a class="cert-verify direct" href="https://www.credly.com/badges/96c8c5e2-ce0a-4ec8-b4bf-a0715b1b7673/public_url" target="_blank">✓ Verify on Credly ↗</a>
+      </div>
+    </div>
+
+    <!-- 13. Getting Started with Cisco Packet Tracer (Self-Paced) -->
+    <div class="cert-card" data-category="network" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Self-Paced</span>
+        </div>
+        <div class="cert-name">Getting Started with Cisco Packet Tracer</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Apr 18, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 14. Linux Fundamentals Badge -->
+    <div class="cert-card" data-category="cyber" data-direct="true">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Linux OS</span>
+          <span class="cert-tag verified-pill">TryHackMe Badge</span>
+        </div>
+        <div class="cert-name">cat linux.txt — Linux Fundamentals Badge</div>
+        <div class="cert-issuer">TryHackMe</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Jan 2026</span>
+        <a class="cert-verify direct" href="https://tryhackme.com/Mahmoud.kullab/badges/terminaled" target="_blank">✓ Verify Badge ↗</a>
+      </div>
+    </div>
+
+    <!-- 15. Java Programming & CompTIA A+ -->
+    <div class="cert-card" data-category="ai" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Dev &amp; Hardware</span>
+        </div>
+        <div class="cert-name">Java Programming &amp; CompTIA A+ (Self-Study)</div>
+        <div class="cert-issuer">Self-Directed Technical Training</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Jan – Feb 2026</span>
+        <span class="cert-date" style="color:#34d399">✓ Completed</span>
+      </div>
+    </div>
+
+    <!-- 16. Networking Fundamentals -->
+    <div class="cert-card" data-category="network" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">22 Hours</span>
+        </div>
+        <div class="cert-name">Networking Fundamentals — Network Basics</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Jan 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 17. Offensive Security Intro -->
+    <div class="cert-card" data-category="cyber" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Red Teaming</span>
+        </div>
+        <div class="cert-name">Offensive Security Intro</div>
+        <div class="cert-issuer">TryHackMe</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Dec 2025</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Badge ↗</a>
+      </div>
+    </div>
+
+    <!-- 18. Canva for Beginners -->
+    <div class="cert-card" data-category="business" data-direct="true">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">Visual Design</span>
+          <span class="cert-tag verified-pill">ID: X6JYWIUJITVX</span>
+        </div>
+        <div class="cert-name">Canva for Beginners (Project Certificate)</div>
+        <div class="cert-issuer">Coursera — Freedom Learning Group</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Nov 3, 2025</span>
+        <a class="cert-verify direct" href="https://coursera.org/verify/X6JYWIUJITVX" target="_blank">✓ Verify on Coursera ↗</a>
+      </div>
+    </div>
+
+    <!-- 19. Advanced English Language Courses -->
+    <div class="cert-card" data-category="business" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">330 Hours</span>
+        </div>
+        <div class="cert-name">Advanced English Language Courses</div>
+        <div class="cert-issuer">Palestinian Red Crescent Society (PRCS)</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">2020</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 20. Professional Home Electrician Diploma -->
+    <div class="cert-card" data-category="business" data-direct="false">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">80 Hours · MoE</span>
+        </div>
+        <div class="cert-name">Professional Home Electrician Diploma</div>
+        <div class="cert-issuer">Golden House Consulting &amp; Training</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Sep 12, 2019</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div id="emptyCertState">
+    <span class="en">No matching credentials found. Try clearing your search or filter.</span>
+    <span class="ar">لم يتم العثور على شهادات مطابقة. جرّب مسح نص البحث أو تغيير التصنيف.</span>
+  </div>
+
+  <div style="text-align: center; margin-top: 2.5rem;" id="toggleBtnContainer">
+    <button onclick="toggleCerts()" id="toggleCertsBtn" class="btn-outline">
+      <span class="en">⬇ Show All 20 Credentials</span>
+      <span class="ar">⬇ عرض جميع الشهادات (20)</span>
+    </button>
+  </div>
+</section>
+
+<!-- EXPERIENCE & EDUCATION -->
+<section id="experience" class="reveal">
+  <div class="section-header">
+    <div>
+      <span class="section-label"><span class="en">05 // Career &amp; Training Logs</span><span class="ar">05 // السجل المهني والتدريبي</span></span>
+      <h2 class="section-title"><span class="en">Experience &amp; Education</span><span class="ar">الخبرة العملية والتأهيل</span></h2>
+    </div>
+  </div>
+
+  <div class="dual-timeline">
+    <div class="timeline-col">
+      <h3><span class="en">💼 Professional &amp; Volunteer Experience</span><span class="ar">💼 الخبرة العملية والتطوعية</span></h3>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="tl-card">
+            <div class="tl-date">Jan 2024 – Present</div>
+            <div class="tl-title">
+              <span class="en">ICT Specialist (Volunteer)</span><span class="ar">أخصائي تقنية معلومات (تطوع)</span>
+            </div>
+            <div class="tl-org"><span class="en">Palestinian Red Crescent Society (PRCS) · Khan Younis</span><span class="ar">جمعية الهلال الأحمر الفلسطيني · خان يونس</span></div>
+            <div class="tl-desc en">Delivering direct and remote L1/L2 technical support, maintaining organizational IT infrastructure, and enforcing information security protocols to safeguard institutional data.</div>
+            <div class="tl-desc ar">تقديم الدعم الفني المباشر وعن بُعد، صيانة البنية التحتية لتقنية المعلومات، وتطبيق إجراءات أمن المعلومات لحماية بيانات المؤسسة.</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-card">
+            <div class="tl-date">Jan 2024 – Present</div>
+            <div class="tl-title">
+              <span class="en">Data Entry Clerk (Volunteer)</span><span class="ar">موظف إدخال بيانات (تطوع)</span>
+            </div>
+            <div class="tl-org"><span class="en">Palestinian Red Crescent Society (PRCS) · Khan Younis</span><span class="ar">جمعية الهلال الأحمر الفلسطيني · خان يونس</span></div>
+            <div class="tl-desc en">Managing high-volume database entry, organizing digital records for integrity and confidentiality, and executing systematic quality-assurance audits.</div>
+            <div class="tl-desc ar">إدخال وإدارة قواعد البيانات بدقة عالية، تنظيم السجلات الرقمية، وإجراء فحوصات التحقق وضبط الجودة لتقليل الأخطاء.</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-card">
+            <div class="tl-date">Jan 2019 – Present</div>
+            <div class="tl-title">
+              <span class="en">IT Technician &amp; Software Programmer</span><span class="ar">فني تقنية معلومات ومبرمج</span>
+              <span class="tl-badge"><span class="en">Self-Employed</span><span class="ar">عمل حر</span></span>
+            </div>
+            <div class="tl-org"><span class="en">Pro Laptop · Khan Younis</span><span class="ar">برو لاب توب · خان يونس</span></div>
+            <div class="tl-desc en">Hardware repair, custom OS deployment, and complex diagnostics for PCs &amp; smartphones; creator of the 100-tool ProLaptop Ultimate v3.1 framework and WinPE rescue workflows.</div>
+            <div class="tl-desc ar">تشخيص وصيانة أعطال الحواسيب والهواتف الذكية، برمجة الأنظمة، وتطوير إطار الصيانة والأمن السيبراني ProLaptop Ultimate v3.1.</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-card">
+            <div class="tl-date">Sep 2024 – Oct 2024</div>
+            <div class="tl-title">
+              <span class="en">Emergency Vaccination Campaign Field Worker</span><span class="ar">عامل ميداني في حملة التطعيم الطارئة</span>
+            </div>
+            <div class="tl-org"><span class="en">UNICEF · Gaza Strip</span><span class="ar">منظمة اليونيسف (UNICEF) · قطاع غزة</span></div>
+            <div class="tl-desc en">Coordinated field logistics, beneficiary tracking, and operational workflows alongside local health teams during the national emergency polio vaccination campaign.</div>
+            <div class="tl-desc ar">إدارة اللوجستيات الميدانية والتنسيق مع الفرق الصحية المحلية خلال الحملة الوطنية الطارئة للتطعيم ضد شلل الأطفال.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-col">
+      <h3><span class="en">🎓 Education, Training &amp; Leadership</span><span class="ar">🎓 التعليم والتدريب والقيادة المجتمعية</span></h3>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="tl-card">
+            <div class="tl-date">2026 – Present</div>
+            <div class="tl-title">
+              <span class="en">Technical Mentor &amp; Team Member</span><span class="ar">موجه تقني وعضو فريق</span>
+            </div>
+            <div class="tl-org"><span class="en">Ofuq (AFOQ) Engineering Community &amp; TALENT</span><span class="ar">فريق ومجتمع أفق الهندسي (AFOQ) ومنصة TALENT</span></div>
+            <div class="tl-desc en">Guiding learners and youth technically, building practical competency in IT fundamentals, Cisco networking, Windows/Linux administration, and security best practices.</div>
+            <div class="tl-desc ar">دعم المتعلمين وتوجيههم تقنياً، وتنمية مهاراتهم العملية في مجالات تقنية المعلومات وشبكات سيسكو وأنظمة التشغيل والأمن.</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-card">
+            <div class="tl-date">2019 – 2026</div>
+            <div class="tl-title">
+              <span class="en">Global Technical Certifications Track</span><span class="ar">مسار الشهادات والاعتمادات الدولية</span>
+              <span class="tl-badge"><span class="en">20+ Verified</span><span class="ar">+20 شهادة</span></span>
+            </div>
+            <div class="tl-org"><span class="en">Cisco Networking Academy · NVIDIA · HP LIFE · Coursera · Edraak · TryHackMe</span><span class="ar">سيسكو · NVIDIA · HP LIFE · كورسيرا · إدراك · TryHackMe</span></div>
+            <div class="tl-desc en">Completed intensive, verified certification programs across enterprise networking (CCNA: ITN &amp; SRWE), Linux &amp; reconnaissance, AI basics, Excel data management, and ICDL.</div>
+            <div class="tl-desc ar">إتمام برامج تدريبية وشهادات دولية موثقة في هندسة الشبكات (CCNA: ITN &amp; SRWE)، لينكس، الذكاء الاصطناعي، إدارة البيانات وإكسل، وICDL.</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-card">
+            <div class="tl-date">2022</div>
+            <div class="tl-title">
+              <span class="en">High School Certificate (Tawjihi)</span><span class="ar">شهادة الثانوية العامة (التوجيهي)</span>
+            </div>
+            <div class="tl-org"><span class="en">Haroun Al-Rasheed High School · Khan Younis</span><span class="ar">مدرسة هارون الرشيد الثانوية · خان يونس</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+  <div class="section-header">
+    <div>
+      <span class="section-label"><span class="en">06 // Initialize Connection</span><span class="ar">06 // قنوات التواصل المباشر</span></span>
+      <h2 class="section-title"><span class="en">Get In Touch</span><span class="ar">تواصل معي</span></h2>
+    </div>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-item">
+        <a href="mailto:mahmood.kullab2004@gmail.com" class="contact-item-left" style="text-decoration:none; color:inherit;">
+          <div class="contact-icon">✉</div>
+          <div><div class="contact-label">Email</div><div class="contact-value">mahmood.kullab2004@gmail.com</div></div>
+        </a>
+        <button class="copy-pill" onclick="copyText('mahmood.kullab2004@gmail.com', 'email')">
+          <span class="en">Copy</span><span class="ar">نسخ</span>
+        </button>
+      </div>
+
+      <div class="contact-item">
+        <a href="https://wa.me/970599548716" target="_blank" class="contact-item-left" style="text-decoration:none; color:inherit;">
+          <div class="contact-icon">☎</div>
+          <div><div class="contact-label">Phone / WhatsApp</div><div class="contact-value" dir="ltr">+970 599 548 716</div></div>
+        </a>
+        <button class="copy-pill" onclick="copyText('+970599548716', 'phone')">
+          <span class="en">Copy</span><span class="ar">نسخ</span>
+        </button>
+      </div>
+
+      <a href="https://linkedin.com/in/m-kullab" target="_blank" class="contact-item">
+        <div class="contact-item-left">
+          <div class="contact-icon">in</div>
+          <div><div class="contact-label">LinkedIn</div><div class="contact-value">linkedin.com/in/m-kullab</div></div>
+        </div>
+        <span style="color:var(--accent); font-size:0.85rem;">↗</span>
+      </a>
+
+      <a href="https://github.com/mahmoud-kullab" target="_blank" class="contact-item">
+        <div class="contact-item-left">
+          <div class="contact-icon">⌥</div>
+          <div><div class="contact-label">GitHub</div><div class="contact-value">github.com/mahmoud-kullab</div></div>
+        </div>
+        <span style="color:var(--accent); font-size:0.85rem;">↗</span>
+      </a>
+
+      <a href="https://x.com/m_s_kullab" target="_blank" class="contact-item">
+        <div class="contact-item-left">
+          <div class="contact-icon">𝕏</div>
+          <div><div class="contact-label">X (Twitter)</div><div class="contact-value">x.com/m_s_kullab</div></div>
+        </div>
+        <span style="color:var(--accent); font-size:0.85rem;">↗</span>
+      </a>
+    </div>
+
+    <div class="secure-box">
+      <h3 class="en">Ready to Collaborate?</h3>
+      <h3 class="ar">جاهز للانضمام إلى فريقكم التقني</h3>
+      <p class="en">Available for full-time, remote, and freelance roles in IT Support &amp; Infrastructure, Network Administration (CCNA), Data Management, and Technical Operations.</p>
+      <p class="ar">متاح حالياً لفرص العمل الكامل، العمل عن بُعد، والمشاريع التقنية في مجالات الدعم الفني، هندسة الشبكات (CCNA)، إدارة البيانات، والعمليات التقنية.</p>
+      <a href="mailto:mahmood.kullab2004@gmail.com" class="btn-primary">
+        <span class="en">✉️ Send Direct Email</span><span class="ar">✉️ إرسال بريد إلكتروني مباشر</span>
+      </a>
+      <a href="https://wa.me/970599548716" target="_blank" class="btn-outline">
+        <span class="en">💬 Message on WhatsApp</span><span class="ar">💬 محادثة فورية عبر واتساب</span>
+      </a>
+      <a href="./CV.pdf" target="_blank" class="btn-outline">
+        <span class="en">📄 Download Latest CV (PDF)</span><span class="ar">📄 تحميل أحدث نسخة من السيرة الذاتية</span>
+      </a>
+      <a href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank" class="btn-outline" style="margin-bottom:0">
+        <span class="en">📁 Browse Full Certificate Archive</span><span class="ar">📁 تصفح الأرشيف الكامل للشهادات</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="en">© 2026 Mahmoud Sami Kullab · ICT &amp; Network Portfolio · Khan Younis, Gaza Strip 🇵🇸</span>
+  <span class="ar">© 2026 محمود سامي كلاب · صُمم وطُوّر في خان يونس، قطاع غزة 🇵🇸</span>
+</footer>
+
+<script>
+let currentLang = 'en';
+let certsExpanded = false;
+let activeCategory = 'all';
+let verifiedOnly = false;
+let toastTimer;
+
+function toggleLang() {
+  currentLang = currentLang === 'en' ? 'ar' : 'en';
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+  document.getElementById('langBtn').textContent = currentLang === 'en' ? 'عربي' : 'English';
+  document.getElementById('certSearchInput').placeholder = currentLang === 'en'
+    ? '🔍 Search certificates (e.g. CCNA, NVIDIA, HP, Excel)...'
+    : '🔍 ابحث في الشهادات (مثال: CCNA, NVIDIA, HP, Excel)...';
+  updateCertDisplay();
+}
+
+function toggleMenu() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+function closeMenu() {
+  document.getElementById('navLinks').classList.remove('open');
+}
+
+function switchTab(paneId, btnEl) {
+  document.querySelectorAll('.t-pane').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.t-tab').forEach(b => b.classList.remove('active'));
+  document.getElementById(paneId).classList.add('active');
+  btnEl.classList.add('active');
+}
+
+function filterCerts(category, btnEl) {
+  activeCategory = category;
+  document.querySelectorAll('.filter-btn:not(.verified-toggle)').forEach(b => b.classList.remove('active'));
+  btnEl.classList.add('active');
+  updateCertDisplay();
+}
+
+function toggleVerifiedOnly(btnEl) {
+  verifiedOnly = !verifiedOnly;
+  btnEl.classList.toggle('active', verifiedOnly);
+  updateCertDisplay();
+}
+
+function toggleCerts() {
+  certsExpanded = !certsExpanded;
+  updateCertDisplay();
+}
+
+function updateCertDisplay() {
+  const cards = document.querySelectorAll('.cert-card');
+  const query = document.getElementById('certSearchInput').value.toLowerCase().trim();
+  const toggleContainer = document.getElementById('toggleBtnContainer');
+  const toggleBtn = document.getElementById('toggleCertsBtn');
+  const emptyState = document.getElementById('emptyCertState');
+
+  let matchedCount = 0;
+  const isUnfiltered = (activeCategory === 'all' && !query && !verifiedOnly);
+
+  cards.forEach((card) => {
+    const cat = card.getAttribute('data-category');
+    const isDirect = card.getAttribute('data-direct') === 'true';
+    const text = card.innerText.toLowerCase();
+    const matchesCat = (activeCategory === 'all' || cat === activeCategory);
+    const matchesQuery = (!query || text.includes(query));
+    const matchesDirect = (!verifiedOnly || isDirect);
+
+    if (matchesCat && matchesQuery && matchesDirect) {
+      if (isUnfiltered && !certsExpanded && matchedCount >= 6) {
+        card.style.display = 'none';
+      } else {
+        card.style.display = 'flex';
+      }
+      matchedCount++;
+    } else {
+      card.style.display = 'none';
+    }
+  });
+
+  emptyState.style.display = matchedCount === 0 ? 'block' : 'none';
+
+  if (isUnfiltered) {
+    toggleContainer.style.display = 'block';
+    if (currentLang === 'en') {
+      toggleBtn.innerHTML = certsExpanded ? '⬆ Show Top 6 Only' : `⬇ Show All ${cards.length} Credentials`;
+    } else {
+      toggleBtn.innerHTML = certsExpanded ? '⬆ عرض أبرز 6 شهادات فقط' : `⬇ عرض جميع الشهادات (${cards.length})`;
+    }
+  } else {
+    toggleContainer.style.display = 'none';
+  }
+}
+
+function copyText(value, type) {
+  navigator.clipboard.writeText(value);
+  const toast = document.getElementById('toast');
+  if (type === 'email') {
+    toast.textContent = currentLang === 'en' ? '✓ Email copied to clipboard!' : '✓ تم نسخ البريد الإلكتروني بنجاح!';
+  } else {
+    toast.textContent = currentLang === 'en' ? '✓ Phone number copied!' : '✓ تم نسخ رقم الهاتف بنجاح!';
+  }
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+}
+
+// Animated KPI counters
+function animateCounters() {
+  document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+    if (el.dataset.animated) return;
+    el.dataset.animated = '1';
+    const target = parseFloat(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const decimals = parseInt(el.dataset.decimal || '0', 10);
+    const duration = 950;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      const val = target * eased;
+      el.textContent = (decimals ? val.toFixed(decimals) : Math.round(val)) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+}
+
+// Scroll events
+window.addEventListener('scroll', () => {
+  const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+  const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+  document.getElementById('scrollProgress').style.width = progress + '%';
+
+  document.getElementById('mainNav').classList.toggle('scrolled', scrollTop > 20);
+  document.getElementById('backToTop').classList.toggle('show', scrollTop > 450);
+
+  const sections = document.querySelectorAll('section');
+  const navItems = document.querySelectorAll('.nav-item');
+  let currentSec = '';
+  sections.forEach(sec => {
+    if (window.scrollY >= sec.offsetTop - 190) {
+      currentSec = sec.getAttribute('id');
+    }
+  });
+  navItems.forEach(item => {
+    item.classList.remove('active');
+    if (item.getAttribute('href') === '#' + currentSec) {
+      item.classList.add('active');
+    }
+  });
+});
+
+updateCertDisplay();
+
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      if (e.target.id === 'about') animateCounters();
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
+reveals.forEach(r => observer.observe(r));
+</script>
+</body>
+</html>
